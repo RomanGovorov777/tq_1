@@ -62,7 +62,7 @@
         "use_timestamp": true
     },
     "max_bots": 0,
-    "max_players": 50,
+    "max_players": 1000,
     "name": "open.mp server",
     "network": {
         "acks_limit": 3000,
@@ -102,7 +102,7 @@
     },
     "password": "",
     "pawn": {
-        "legacy_plugins": ["mysql.dll"],
+        "legacy_plugins": ["mysql.dll", "streamer.dll"],
         "main_scripts": [
             "new 1"
         ],

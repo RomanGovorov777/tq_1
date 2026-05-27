@@ -1,6 +1,7 @@
 #include <open.mp>
 #include <a_mysql>
 #include <Pawn.CMD>
+#include <streamer>
 
 #define MYSQL_HOST      "localhost"
 #define MYSQL_USER      "root"
@@ -8,6 +9,8 @@
 #define MYSQL_DATABASE  "tq_1"
 
 new MySQL:mysql;
+
+#include "tq_1.inc"
 
 main()
 {
@@ -35,6 +38,7 @@ public OnGameModeInit()
 		printf("Successfully connected to MySQL database!");
 	}
 
+	Greenhouse_OnGameModeInit();
 	return 1;
 }
 
@@ -45,11 +49,13 @@ public OnGameModeExit()
 
 public OnPlayerConnect(playerid)
 {
+	Greenhouse_OnPlayerConnect(playerid);
 	return 1;
 }
 
 public OnPlayerDisconnect(playerid, reason)
 {
+	Greenhouse_OnPlayerDisconnect(playerid);
 	return 1;
 }
 
